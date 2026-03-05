@@ -1,4 +1,7 @@
 # Gender-Wage-Gap-L-E
+<img width="543" height="115" alt="tableee" src="https://github.com/user-attachments/assets/2edccbf4-bcb0-48e6-aaf2-116f91fc84db" />
+
+
 This project analyzes the gender wage gap within the framework of U.S. Labor & Employment law, examining how commonly cited statistics—such as the “77 cents to the dollar” figure—are interpreted in policy and legal discussions about pay equity. Using national earnings data and Python-based visualizations, the analysis compares unadjusted wage gap figures with adjusted models that control for variables such as occupation, industry, education, work experience, and hours worked.
 
 The findings illustrate that while aggregate statistics show a substantial disparity in earnings between men and women, the gap narrows significantly when controlling for labor market factors, leaving an estimated 4–8% unexplained differential that scholars often examine in the context of potential gender discrimination under employment law frameworks, including equal pay and anti-discrimination statutes.
